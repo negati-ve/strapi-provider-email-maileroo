@@ -10,9 +10,10 @@
     "maileroo",
     "transactional-email"
   ],
+  "author": "negati-ve",
   "repository": {
     "type": "git",
-    "url": "https://github.com/yourusername/strapi-provider-email-maileroo.git"
+    "url": "https://github.com/negati-ve/strapi-provider-email-maileroo.git"
   },
   "license": "MIT",
   "engines": {
