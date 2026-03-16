@@ -1,0 +1,33 @@
+{
+  "name": "strapi-provider-email-maileroo",
+  "version": "1.0.0",
+  "description": "Maileroo email provider for Strapi v4/v5",
+  "main": "./lib/index.js",
+  "keywords": [
+    "strapi",
+    "strapi-provider",
+    "email",
+    "maileroo",
+    "transactional-email"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/strapi-provider-email-maileroo.git"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "axios": "^1.6.2"
+  },
+  "peerDependencies": {
+    "@strapi/strapi": "^4.0.0 || ^5.0.0"
+  },
+  "strapi": {
+    "name": "maileroo",
+    "displayName": "Maileroo",
+    "description": "Send emails using Maileroo",
+    "isProvider": true
+  }
+}
